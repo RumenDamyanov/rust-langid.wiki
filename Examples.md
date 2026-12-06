@@ -1,6 +1,6 @@
 # Examples
 
-These snippets follow the same thresholds as `rumenx/php-langid`. A decisive call is `Outcome::Language`. A close split is `Outcome::Distribution`.
+These snippets follow the same thresholds as [php-langid](https://github.com/RumenDamyanov/php-langid) and [go-langid](https://github.com/RumenDamyanov/go-langid). A decisive call is `Outcome::Language`. A close split is `Outcome::Distribution`.
 
 ## Read the result three ways
 
